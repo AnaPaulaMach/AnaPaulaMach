@@ -16,7 +16,7 @@ I'm an Information Systems Analyst, currently completing my bachelor's degree in
 
 A recommendation system based on the Labeled Argumentation Framework (LAF). It analyzes product reviews and unstructured text to identify arguments, conflicts and evidence for more explainable recommendations.
 
-[Explore the demo](https://extraccion-argumentos-production.up.railway.app/)
+[Explore the demo](https://extraccion-argumentos-production.up.railway.app/) · [Tokenization simulator (spaCy)](https://huggingface.co/spaces/PerroCaminandoRapido/simulador-spacy-es)
 
 <h3><img alt="Stack" src="assets/section-stack-glow-v1.svg" width="100%" height="40" /></h3>
 
